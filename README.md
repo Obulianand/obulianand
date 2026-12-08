@@ -1,31 +1,28 @@
 # Hi there, I'm Obulianand V 👋
 
-I am a **Senior Software Engineer** with a strong focus on building responsive, highly dynamic web applications and connecting them to robust, secure backends. I enjoy tackling complex architectural challenges and leveraging modern AI tools to streamline software engineering. 
+I am a **Senior Software Engineer** with 4+ years of experience building high-performance, scalable full-stack web applications and RESTful services. I enjoy architecting responsive enterprise interfaces, optimizing backend data workflows, and leveraging AI-augmented workflows to accelerate feature delivery.
 
 ## 👨‍💻 About Me
 
-- 🔭 I have extensive experience working with **Angular (17+)**, creating scalable user interfaces.
-- 🌱 Currently focused on end-to-end development, specifically integrating **Node.js** backend services with **MS SQL Server** using secure, asynchronous API patterns.
-- ⚙️ Passionate about state management, reactive programming, and writing clean, injection-safe database queries.
-- 🏸 **Off the keyboard:** I'm a highly competitive badminton player and love spending time on the court.
-- ⚡ **Fun fact:** I regularly explore how AI can redefine approaches to software architecture and coding workflows. 
+- 🔭 Extensive experience building scalable, responsive web applications using **Angular (v18+)**, **TypeScript**, **RxJS**, and **NgRx**.
+- 🌱 Focused on end-to-end full-stack development—integrating **Java**, **Spring Boot**, and RESTful APIs with **MySQL** and automated RSS/XML backend pipelines.
+- ⚙️ Passionate about reactive state management, performance optimization (cutting load times by up to 30%), and clean, maintainable code.
+- 🏆 Certified in **Claude Code in Action** (Anthropic) and actively leveraging tools like **Cursor**, **Claude**, and **GitHub Copilot** to streamline engineering workflows.
+- 🏸 **Off the keyboard:** I'm a competitive badminton player and love hitting the road for long trips.
 
 ## 🛠️ Tech Stack & Skills
 
 ### **Frontend Development**
-*   **Core:** TypeScript, JavaScript (Vanilla & ES6+)
-*   **Frameworks & Libraries:** Angular (17+), RxJS, NgRx
-*   **UI & Styling:** Bootstrap, HTML5, CSS3
+- **Languages:** TypeScript, JavaScript (ES6+), HTML5, CSS3
+- **Frameworks & Libraries:** Angular (v18+), RxJS, NgRx, PrimeNG, Bootstrap
 
 ### **Backend & Database**
-*   **Environment:** Node.js
-*   **Database:** MS SQL Server (SSMS)
-*   **Integration & Architecture:** RESTful API design, `mssql` / `msnodesqlv8` drivers, parameterized SQL queries
+- **Languages & Frameworks:** Java, Spring, Spring Boot
+- **Database & APIs:** MySQL, SQL, RESTful APIs, RSS/XML Data Pipelines
 
-### **Tools & Workflow**
-*   **API Testing:** Postman
-*   **Version Control:** Git & GitHub
-*   **AI Assistants:** Claude & Cursor
+### **Tools, AI & Workflow**
+- **AI Assistants:** Cursor, Claude, GitHub Copilot
+- **Development & Design:** Git, GitHub, Postman, VS Code, Figma
 
 ---
 
@@ -37,7 +34,6 @@ I am a **Senior Software Engineer** with a strong focus on building responsive, 
 
 ## 📫 Let's Connect
 
+- **GitHub:** [github.com/Obulianand](https://github.com/Obulianand)
 - **LinkedIn:** [linkedin.com/in/obulianand-v](https://www.linkedin.com/in/obulianand-v/)
-<!-- - **Portfolio/Website:** [your-website.com](https://your-website.com) -->
-
 - **Email:** [obulianand19@gmail.com](mailto:obulianand19@gmail.com)
